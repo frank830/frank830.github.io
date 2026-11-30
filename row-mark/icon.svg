@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <radialGradient id="ink" cx=".25" cy=".12" r=".91"><stop stop-color="#8b617a"/><stop offset=".55" stop-color="#50384f"/><stop offset="1" stop-color="#281d32"/></radialGradient>
+  <linearGradient id="wool" x1="0" x2=".8" y2="1"><stop stop-color="#fff5df"/><stop offset=".5" stop-color="#edbdab"/><stop offset="1" stop-color="#da8d91"/></linearGradient>
+  <pattern id="linen" width="92" height="86" patternUnits="userSpaceOnUse"><path d="M9 10 Q18 56 46 76 Q68 53 83 10" fill="none" stroke="#f0c0b1" opacity=".13" stroke-width="6"/><path d="M9 12 Q18 57 46 78 Q68 54 83 12" fill="none" stroke="#2a1e32" opacity=".55" stroke-width="2"/></pattern>
+  <path id="marker" d="M289 722 Q340 812 449 752 L694 566 Q751 520 708 460 Q672 411 624 454 L521 544 Q476 591 433 563 Q386 527 426 485 L624 279 Q664 239 627 198 Q588 163 552 201 L314 452 Q223 551 294 639 Q354 710 422 678 L518 619"/>
+  <path id="strand" d="M153 635 Q179 672 239 665 Q279 659 302 629 M595 748 Q708 803 863 742"/>
+</defs>
+<rect width="1024" height="1024" fill="url(#ink)"/>
+<rect width="1024" height="1024" fill="url(#linen)"/>
+<path d="M171 271 Q246 208 330 225 M727 800 Q793 760 856 771" fill="none" stroke="#ffc899" stroke-width="4" opacity=".44" stroke-dasharray="8 12"/>
+<use href="#strand" stroke="#24152a" stroke-width="34" fill="none" stroke-linecap="round" opacity=".6"/>
+<use href="#strand" stroke="#e9ad87" stroke-width="19" fill="none" stroke-linecap="round"/>
+<use href="#marker" transform="translate(0 12)" stroke="#201425" stroke-width="96" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".64"/>
+<use href="#marker" stroke="url(#wool)" stroke-width="77" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#marker" transform="translate(-6 -6)" stroke="#fff1df" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<use href="#marker" stroke="#784055" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 13" opacity=".42"/>
+<circle cx="787" cy="293" r="20" fill="#f4ba94"/>
+<path d="M785 229V262 M785 324V357 M721 293H754 M818 293H851" stroke="#fac7a6" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+ <defs>
+  <linearGradient id="forest" x2="1" y2="1"><stop stop-color="#406052"/><stop offset="0.6" stop-color="#263F32"/><stop offset="1" stop-color="#132A21"/></linearGradient>
+  <linearGradient id="amber" x2="1" y2="1"><stop stop-color="#B67848"/><stop offset="1" stop-color="#8F4E35"/></linearGradient>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#F8EBD0"/><stop offset="1" stop-color="#D7B788"/></linearGradient>
+  <pattern id="weave" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0H14 M3 0V14 M10 0V14 M0 7H14" fill="none" stroke="#E8D4AB" stroke-width="1" opacity=".10"/></pattern>
+  <pattern id="graph" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 1H36 M1 0V36" fill="none" stroke="#5A412B" stroke-width="1.5" opacity=".19"/></pattern>
+  <clipPath id="front"><path d="M276 192l315-41 112 99 63 458-422 55z"/></clipPath>
+ </defs>
+ <path fill="url(#forest)" d="M0 0h1024v1024H0z"/>
+ <path fill="url(#weave)" d="M0 0h1024v1024H0z"/>
+ <path d="M239 337l425-144 177 536-425 144z" fill="#132820" opacity=".51"/>
+ <path d="M212 316l425-144 177 536-425 144z" fill="url(#amber)" stroke="#E1AD77" stroke-width="3"/>
+ <path d="M297 215l315-41 112 99 63 458-422 55z" fill="#102C20" opacity=".42"/>
+ <path d="M276 192l315-41 112 99 63 458-422 55z" fill="url(#paper)" stroke="#F9EACD" stroke-width="4"/>
+ <path fill="url(#graph)" clip-path="url(#front)" d="M200 120h600v670H200z"/>
+ <path d="M591 151l13 112 99-13z" fill="#BA8F62" stroke="#F3DFB4" stroke-width="3"/>
+ <path d="M407 299Q471 344 535 280c4 100 38 158 107 190l16 159q-115 46-245 23l-23-153q62-52 17-200Z" fill="none" stroke="#705037" stroke-width="7" stroke-dasharray="13 11" stroke-linejoin="round"/>
+ <path d="M455 510l46-64 41 55m-41-55 20 124" fill="none" stroke="#775735" stroke-width="5" stroke-linecap="round"/>
+ <path d="M175 887h677 M211 872v15m42-15v15m42-28v28m42-15v15m42-15v15m42-28v28m42-15v15m42-15v15m42-28v28m42-15v15m42-15v15m42-28v28m42-15v15m42-15v15m42-28v28" fill="none" stroke="#DBC295" stroke-width="3.5" opacity=".75"/>
+ <circle cx="686" cy="610" r="139" fill="#0B251B" opacity=".35"/>
+ <circle cx="665" cy="589" r="139" fill="#203D2F" stroke="#E5CB9C" stroke-width="7"/>
+ <circle cx="665" cy="589" r="122" fill="none" stroke="#83A08D" stroke-width="2" stroke-dasharray="4 9"/>
+ <circle cx="651" cy="573" r="46" fill="none" stroke="#FBEDD0" stroke-width="15"/>
+ <path d="m687 608 40 43" fill="none" stroke="#FBEDD0" stroke-width="17" stroke-linecap="round"/>
+ <path d="M617 570q9-23 28-30" fill="none" stroke="#E5CB9C" stroke-width="4" opacity=".72" stroke-linecap="round"/>
+</svg>
