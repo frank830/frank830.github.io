@@ -5,20 +5,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PageFit Support · 整页使用帮助</title>
 <style>
-:root{color-scheme:light dark;--paper:#f5f5fb;--card:#fff;--ink:#1d1c3d;--sub:#515268;--accent:#4139bd;--mark:#ffc281;--tint:#e8e7ff}
-@media(prefers-color-scheme:dark){:root{--paper:#141427;--card:#21213a;--ink:#fafaff;--sub:#c6c6df;--accent:#c0bdff;--tint:#302e54}}
+:root{color-scheme:light dark;--paper:#f5f5fb;--card:#fff;--ink:#1d1c3d;--sub:#515268;--accent:#4139bd;--mark:#ff8048;--tint:#e8e7ff}
+@media(prefers-color-scheme:dark){:root{--paper:#141427;--card:#21213a;--ink:#fafaff;--sub:#c6c6df;--accent:#c0bdff;--tint:#302e54;--mark:#ff9a73}}
 *{box-sizing:border-box}
 body{margin:0;overflow-wrap:anywhere;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,sans-serif}
-main{max-width:800px;padding:clamp(18px,5vw,45px);margin:auto}
+main{max-width:800px;margin:auto}article{padding:clamp(18px,5vw,45px)}
 #chinese{display:none}#chinese:target{display:block}#chinese:target~#english{display:none}
 header,nav,.brand,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 header,footer{justify-content:space-between}
 .brand{font-weight:780;font-size:1.3rem}
-.brand i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--mark);color:#40220b;font:25px/1 system-ui}
+.brand i{position:relative;width:32px;height:29px;transform:rotate(-10deg)}
+.brand i::before,.brand i::after{content:"";position:absolute;border-radius:99px}
+.brand i::before{width:29px;height:11px;top:1px;left:0;background:var(--accent);box-shadow:0 16px var(--accent)}
+.brand i::after{right:0;top:9px;width:10px;height:10px;background:var(--mark);box-shadow:0 0 0 2px var(--paper)}
 a{color:var(--accent);font-weight:650;text-underline-offset:4px}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 nav a,.email{display:inline-block;background:var(--card);padding:10px 18px;border-radius:999px;text-decoration:none;text-align:center;min-height:44px}
-a:hover{text-decoration:underline}
+a:hover{text-decoration:underline} a:active{opacity:.8}
 h1{font-size:clamp(2.25rem,7vw,3.8rem);line-height:1.1;letter-spacing:-.035em;font-weight:780;margin:52px 0 14px}
 p{margin:0;color:var(--sub);overflow-wrap:anywhere}
 .intro{font-size:1.13rem;line-height:1.5;max-width:580px;margin-bottom:34px}
@@ -32,18 +35,18 @@ summary:after{content:"+";position:absolute;right:0;top:50%;transform:translateY
 details[open] summary:after{content:"−"} details[open]>p{margin:0;padding-bottom:22px}
 aside{margin-top:26px;background:var(--tint)}aside a.email{background:var(--accent);color:var(--card);margin:16px 0 4px;overflow-wrap:anywhere;max-width:100%}
 footer{font-size:.9rem;padding:20px 0;color:var(--sub)}
-@media(max-width:480px){body{font-size:16px}nav{gap:6px}nav a{padding:10px 12px}h1{margin-top:35px}header{align-items:flex-start}}
+@media(max-width:480px){body{font-size:16px}nav{gap:6px}nav a{padding:10px 12px}h1{margin-top:35px}header{align-items:center}}
 @media print{nav,summary:after{display:none}details:not([open])>p{display:block}}
 </style>
 </head>
 <body><main>
 <article lang="zh-Hans" id="chinese">
-<header><div class="brand"><i aria-hidden="true">✂︎</i>整页</div>
+<header><div class="brand"><i aria-hidden="true"></i>整页</div>
 <nav aria-label="页面导航"><a href="#english" lang="en">English</a><a href="privacy.html#chinese">隐私政策</a></nav></header>
 <h1>使用帮助</h1>
 <p class="intro">从选图、调整分页到找回已保存的 PDF。</p>
-<details open><summary>怎么把长截图存成 PDF？</summary><p>从照片或文件选图，也可以点「试用示例」。选好 A4 或 Letter，点「保存 PDF」。要发送或打印，点分享按钮，整页会先保存文件。单张图片可以免费高清导出，不限次数。</p></details>
-<details><summary>保存的 PDF 在哪里？</summary><p>保存后点「打开 PDF」直接阅读，或点「查看保存位置」找到刚保存的文件。以后从首页进「我的 PDF」，按文件名搜索。也可以打开「文件」→「浏览」→「我的 iPhone」→「整页」或「PageFit」→ Exports。移动文件后，在「我的 PDF」下拉刷新。</p></details>
+<details open><summary>怎么把长截图存成 PDF？</summary><p>从照片或文件选图，也可以点「试用示例」。选好 A4 或 Letter，点「保存 PDF」。要发送或打印，点分享按钮，整页会先保存文件。单张图片高清导出免费，不限次数。</p></details>
+<details><summary>保存的 PDF 在哪里？</summary><p>在编辑页直接保存后，点「打开 PDF」即可阅读。如果已在预览页，保存后点「查看保存位置」就能找到文件。在首页进入「我的 PDF」可按文件名搜索。使用系统「文件」时，依次打开「浏览」→「我的 iPhone」→「整页」或「PageFit」→ Exports。移动文件后，在「我的 PDF」下拉刷新。</p></details>
 <details><summary>怎么改名或删除 PDF？</summary><p>打开「我的 PDF」，点文件旁的「···」，选择「重命名」或「删除」。确认删除后，Exports 文件夹里的这份 PDF 也会被删除。原图和另存到其他位置的副本不受影响。需要保留时，请先另存副本。</p></details>
 <details><summary>分页切到文字了，怎么调？</summary><p>拖动分页线右侧的箭头，或点「微调分页」，放大后逐像素移动。打印前可点「预览」逐页确认。整页根据图片里的空隙建议分页位置，不识别文字，也不会给 PDF 添加可搜索的文字层。</p></details>
 <details><summary>PDF 太大，上传不了怎么办？</summary><p>点「预览」→「大小上限」，合并多张图时选「合并文件上限」。单图高清版已经符合要求就能免费保存。需要压缩时，Pro 会尝试将文件压到上限以内。压缩有损，记得放大检查小字。目标太小时，可以提高上限或拆成几份 PDF。</p></details>
@@ -60,12 +63,12 @@ footer{font-size:.9rem;padding:20px 0;color:var(--sub)}
 <footer><span>© 2026 Zi Wu · PageFit 1.4</span></footer>
 </article>
 <article lang="en" id="english">
-<header><div class="brand"><i aria-hidden="true">✂︎</i>PageFit</div>
+<header><div class="brand"><i aria-hidden="true"></i>PageFit</div>
 <nav aria-label="Page navigation"><a href="#chinese" lang="zh-Hans">简体中文</a><a href="privacy.html">Privacy</a></nav></header>
 <h1>PageFit support</h1>
 <p class="intro">Create a PDF, adjust page breaks or find a file you saved.</p>
 <details open><summary>How do I make a PDF?</summary><p>Choose a photo or a file, or tap Try a sample. Select A4 or Letter, then tap Save PDF. To send it or print it, tap Share. PageFit saves the PDF first. You can export one image at full resolution for free as often as you like.</p></details>
-<details><summary>Where are my saved PDFs?</summary><p>Tap Open PDF to read the file you just saved, or Show in My PDFs to see it in the list. On Home, open My PDFs to search by name. In Files, go to Browse → On My iPhone → PageFit → Exports. Pull down in My PDFs to refresh after moving a file.</p></details>
+<details><summary>Where are my saved PDFs?</summary><p>After a direct save, tap Open PDF to read the file. If you’re already in Preview, tap Show in My PDFs to find the saved file. You can also search by name in My PDFs on Home. In Files, go to Browse → On My iPhone → PageFit → Exports. Pull down in My PDFs to refresh after moving a file.</p></details>
 <details><summary>How do I rename or delete a PDF?</summary><p>In My PDFs, tap ••• next to the file. Choose Rename or Delete. Confirming Delete removes the actual PDF from the Exports folder. The original image and copies you saved elsewhere stay intact. Save a copy elsewhere first if you need to keep it.</p></details>
 <details><summary>A page break cuts through a line. How do I move it?</summary><p>Drag the handle beside the break, or tap Adjust breaks to zoom in and move it one pixel at a time. Preview the pages before printing. PageFit looks for gaps in the image. It does not read the text or add a searchable text layer.</p></details>
 <details><summary>How do I meet an upload limit?</summary><p>Open Preview → Size limit, or use Combined file limit for a batch. If a single PDF already fits, you can keep it for free. Pro can compress it to try to meet the limit. Check small print after compression. If the file is still too large, raise the limit or split the job into smaller PDFs.</p></details>
