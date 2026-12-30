@@ -1,7 +1,84 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PageFit Support · 整页使用帮助</title><style>body{font:18px/1.7 system-ui,-apple-system,sans-serif;max-width:760px;margin:40px auto;padding:0 22px;color:#233f30;background:#f7f7f0}h1{font-size:2rem;line-height:1.2}h2{font-size:1.25rem;margin-top:2rem}a{color:#205b3a;text-underline-offset:3px}nav{display:flex;gap:16px;flex-wrap:wrap}section{margin:2.5rem 0}footer{font-size:.9rem;border-top:1px solid #becbb9;padding-top:1rem}a:focus-visible{outline:3px solid #315f45;outline-offset:4px}li{margin:.4rem 0}</style></head><body><header><h1>PageFit · Support</h1><p>Long image to multi-page PDF.</p><nav aria-label="Page navigation"><a href="#chinese" lang="zh-Hans">中文</a><a href="privacy.html">Privacy policy</a></nav></header>
-<main><section aria-labelledby="using"><h2 id="using">Make your PDF</h2><ol><li>Choose one image from Photos or Files, or try the included fictional sample.</li><li>Choose A4 or US Letter. Check the suggested page breaks, then drag a break when you want a different cut. Use undo to restore a previous adjustment.</li><li>Export and inspect the real PDF. Scroll or zoom to check the result, then save or share it using the system share sheet.</li></ol></section>
-<section aria-labelledby="files"><h2 id="files">Where are the files?</h2><p>Exports are saved in Files → On My iPhone → PageFit → Exports. You can save another copy to a location you choose in the share sheet. The original image is not changed.</p><p>Delete unwanted exports in Files. Deleting PageFit removes its local app data, but does not remove copies you saved or shared elsewhere. System backups may retain data.</p></section>
-<section aria-labelledby="limits"><h2 id="limits">Before you print or share</h2><p>Check every page break. Suggestions look for lighter areas, not paragraph meaning. PDF pages contain images, without OCR or editable text. The app does not sharpen blurry images, stitch screenshots or capture other apps.</p><p>Use PNG, JPEG or HEIC. If an image cannot be opened, try a smaller copy or export it as PNG or JPEG. For a PDF that looks blurry, start from a clearer original. Select the matching paper size in your printer settings.</p></section>
-<section aria-labelledby="contact"><h2 id="contact">Contact</h2><p>Email <a href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a>. Include your iOS version, app version and the step that went wrong. Please remove private information before sending images or PDFs.</p></section>
-<section id="chinese" lang="zh-Hans" aria-labelledby="zh-support"><h1 id="zh-support">整页 · 使用帮助</h1><p>选一张已有长图，调整分页线，再导出多页 PDF。</p><h2>怎么用</h2><p>从照片或文件中导入一张图片，也可以体验内置虚构示例。选择 A4 或 Letter 纸张，检查分页线的位置，需要时拖动调整，或撤销上一步。导出后，在实际 PDF 预览里逐页检查，再用系统分享面板保存或分享。</p><h2>文件保存在哪里</h2><p>打开「文件」→「我的 iPhone」→ PageFit → Exports，可以找到导出的 PDF。分享时也可以另存到自己选择的位置。原始图片不会被修改。</p><p>不需要的导出文件可在「文件」里删除。删除 App 会移除设备上的应用本地数据，另存或分享出去的副本不受影响，系统备份中也可能保留数据。</p><h2>导出前再检查一下</h2><p>自动分页只参考浅色区域，不理解段落。PDF 内容是图片，没有 OCR 可搜索文字或可编辑正文。整页不拼接截图，不跨 App 截图，也不会把模糊的原图变清晰。</p><p>支持 PNG、JPEG 和 HEIC。如果图片无法打开，可以改用较小的副本，或转存为 PNG、JPEG。打印时，请把打印机的纸张大小设为与导出时相同。</p><h2>联系支持</h2><p><a href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a>。请说明 iOS 版本、App 版本和出错的操作。发送截图或 PDF 前，请移除其中的私人信息。</p><p><a href="privacy.html#chinese">查看隐私说明</a></p></section></main><footer>© 2026 Zi Wu · Updated November 10, 2026</footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PageFit Support · 整页使用帮助</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5fb;--card:#fff;--ink:#1d1c3d;--sub:#515268;--accent:#4139bd;--mark:#ffc281;--tint:#e8e7ff}
+@media(prefers-color-scheme:dark){:root{--paper:#141427;--card:#21213a;--ink:#fafaff;--sub:#c6c6df;--accent:#c0bdff;--tint:#302e54}}
+*{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,sans-serif}
+main{max-width:800px;padding:clamp(18px,5vw,45px);margin:auto}
+#chinese{display:none}#chinese:target{display:block}#chinese:target~#english{display:none}
+header,nav,.brand,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+.brand{font-weight:780;font-size:1.3rem}
+.brand i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--mark);color:#40220b;font:25px/1 system-ui}
+a{color:var(--accent);font-weight:650;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+nav a,.email{display:inline-block;background:var(--card);padding:10px 18px;border-radius:999px;text-decoration:none;text-align:center;min-height:44px}
+a:hover{text-decoration:underline}
+h1{font-size:clamp(2.25rem,7vw,3.8rem);line-height:1.1;letter-spacing:-.035em;font-weight:780;margin:52px 0 14px}
+p{margin:0;color:var(--sub);overflow-wrap:anywhere}
+.intro{font-size:1.13rem;line-height:1.5;max-width:580px;margin-bottom:34px}
+h2,summary{font-size:1.1rem;line-height:1.45;color:var(--ink);font-weight:710;margin:0}
+h2+p,details[open]>p{margin-top:10px}
+section,details,aside{margin:13px 0;padding:clamp(18px,4vw,28px);background:var(--card);border-radius:29px}
+details{padding-block:0}
+summary{cursor:pointer;list-style:none;position:relative;padding:19px 37px 19px 0;min-height:60px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);background:var(--tint);color:var(--accent);text-align:center;line-height:28px;font-weight:650;border-radius:50%;width:28px;height:28px}
+details[open] summary:after{content:"−"} details[open]>p{margin:0;padding-bottom:22px}
+aside{margin-top:26px;background:var(--tint)}aside a.email{background:var(--accent);color:var(--card);margin:16px 0 4px;overflow-wrap:anywhere;max-width:100%}
+footer{font-size:.9rem;padding:20px 0;color:var(--sub)}
+@media(max-width:480px){body{font-size:16px}nav{gap:6px}nav a{padding:10px 12px}h1{margin-top:35px}header{align-items:flex-start}}
+@media print{nav,summary:after{display:none}details:not([open])>p{display:block}}
+</style>
+</head>
+<body><main>
+<article lang="zh-Hans" id="chinese">
+<header><div class="brand"><i aria-hidden="true">✂︎</i>整页</div>
+<nav aria-label="页面导航"><a href="#english" lang="en">English</a><a href="privacy.html#chinese">隐私政策</a></nav></header>
+<h1>使用帮助</h1>
+<p class="intro">从选图、调整分页到找回已保存的 PDF。</p>
+<details open><summary>怎么把长截图存成 PDF？</summary><p>从照片或文件选图，也可以点「试用示例」。选好 A4 或 Letter，点「保存 PDF」。要发送或打印，点分享按钮，整页会先保存文件。单张图片可以免费高清导出，不限次数。</p></details>
+<details><summary>保存的 PDF 在哪里？</summary><p>保存后点「打开 PDF」直接阅读，或点「查看保存位置」找到刚保存的文件。以后从首页进「我的 PDF」，按文件名搜索。也可以打开「文件」→「浏览」→「我的 iPhone」→「整页」或「PageFit」→ Exports。移动文件后，在「我的 PDF」下拉刷新。</p></details>
+<details><summary>怎么改名或删除 PDF？</summary><p>打开「我的 PDF」，点文件旁的「···」，选择「重命名」或「删除」。确认删除后，Exports 文件夹里的这份 PDF 也会被删除。原图和另存到其他位置的副本不受影响。需要保留时，请先另存副本。</p></details>
+<details><summary>分页切到文字了，怎么调？</summary><p>拖动分页线右侧的箭头，或点「微调分页」，放大后逐像素移动。打印前可点「预览」逐页确认。整页根据图片里的空隙建议分页位置，不识别文字，也不会给 PDF 添加可搜索的文字层。</p></details>
+<details><summary>PDF 太大，上传不了怎么办？</summary><p>点「预览」→「大小上限」，合并多张图时选「合并文件上限」。单图高清版已经符合要求就能免费保存。需要压缩时，Pro 会尝试将文件压到上限以内。压缩有损，记得放大检查小字。目标太小时，可以提高上限或拆成几份 PDF。</p></details>
+<details><summary>如何合并多张图，或分别保存？</summary><p>使用 Pro 时，在首页点「批量处理」，一次最多选 20 张。点各张图片旁的「···」调整顺序。选「合成一份」生成一个 PDF，或选「分别导出」让每张图各存一份。合并时每张图另起一页，合计最多 300 页。截图有重叠时，先裁掉重复部分。</p></details>
+<details><summary>怎么从其他 App 发图片过来？</summary><p>在其他 App 里点分享，选「整页」→「添加到整页」，再打开整页。多张图片可以免费逐张打开。成功导入或主动移除后，暂存副本会被清理。超过 24 小时的暂存副本会在下次检查时清理。</p></details>
+<details><summary>还在使用 1.0.1 版？</summary><p>选图并调整分页后，先导出并预览，再保存 PDF。查找或删除文件时，请打开「文件」→「浏览」→「我的 iPhone」→「整页」或「PageFit」→ Exports。「我的 PDF」和 Pro 功能在 1.4 版提供。</p></details>
+<details><summary>图片打不开怎么办？</summary><p>请选择 PNG、JPEG、HEIC 或 HEIF 文件。先下载云端原图，检查可用空间，图片过长时可以分段导入。兼容的 8 位非交错 PNG 和正向 JPEG 最多 2.5 亿像素，宽 16,384、高 500,000 像素，最大 512 MiB。其他图片最多 3,600 万像素，单边不超过 30,000 像素，最大 100 MiB。每份 PDF 最多 300 页。</p></details>
+<details><summary>换了 iPhone，怎么恢复 Pro？</summary><p>Pro 为一次买断。请在 App Store 登录购买时使用的 Apple 账户，联网后在整页里点「设置」→「整页 Pro」→「恢复购买」。如果购买尚待批准，请等批准后再试。已保存的 PDF 需要单独转移，请在删除 App 或换机前备份。</p></details>
+<aside>
+<h2>联系开发者</h2>
+<p>需要帮助时，请说明设备型号、系统版本和复现步骤。不要发送密码、支付资料或未经脱敏的截图。</p>
+<a class="email" href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a>
+</aside>
+<footer><span>© 2026 Zi Wu · PageFit 1.4</span></footer>
+</article>
+<article lang="en" id="english">
+<header><div class="brand"><i aria-hidden="true">✂︎</i>PageFit</div>
+<nav aria-label="Page navigation"><a href="#chinese" lang="zh-Hans">简体中文</a><a href="privacy.html">Privacy</a></nav></header>
+<h1>PageFit support</h1>
+<p class="intro">Create a PDF, adjust page breaks or find a file you saved.</p>
+<details open><summary>How do I make a PDF?</summary><p>Choose a photo or a file, or tap Try a sample. Select A4 or Letter, then tap Save PDF. To send it or print it, tap Share. PageFit saves the PDF first. You can export one image at full resolution for free as often as you like.</p></details>
+<details><summary>Where are my saved PDFs?</summary><p>Tap Open PDF to read the file you just saved, or Show in My PDFs to see it in the list. On Home, open My PDFs to search by name. In Files, go to Browse → On My iPhone → PageFit → Exports. Pull down in My PDFs to refresh after moving a file.</p></details>
+<details><summary>How do I rename or delete a PDF?</summary><p>In My PDFs, tap ••• next to the file. Choose Rename or Delete. Confirming Delete removes the actual PDF from the Exports folder. The original image and copies you saved elsewhere stay intact. Save a copy elsewhere first if you need to keep it.</p></details>
+<details><summary>A page break cuts through a line. How do I move it?</summary><p>Drag the handle beside the break, or tap Adjust breaks to zoom in and move it one pixel at a time. Preview the pages before printing. PageFit looks for gaps in the image. It does not read the text or add a searchable text layer.</p></details>
+<details><summary>How do I meet an upload limit?</summary><p>Open Preview → Size limit, or use Combined file limit for a batch. If a single PDF already fits, you can keep it for free. Pro can compress it to try to meet the limit. Check small print after compression. If the file is still too large, raise the limit or split the job into smaller PDFs.</p></details>
+<details><summary>How do I combine images or save them separately?</summary><p>With Pro, tap Batch and choose up to 20 images. Tap ••• to reorder them. Choose Combine for one PDF, or Separate for a PDF per image. Each image starts on a new page. A combined PDF can have up to 300 pages. Crop any overlapping content before importing.</p></details>
+<details><summary>How do I send images from another app?</summary><p>In the other app, tap Share → PageFit → Add to PageFit, then open PageFit. You can open images one at a time for free. PageFit removes an inbox copy when you import or remove it, and clears copies older than 24 hours the next time it checks.</p></details>
+<details><summary>Still using PageFit 1.0.1?</summary><p>Choose an image, adjust the breaks, then export and preview the PDF before saving. To find or delete an export, open Files → Browse → On My iPhone → PageFit → Exports. My PDFs and Pro are in version 1.4.</p></details>
+<details><summary>What if an image won’t open?</summary><p>Choose a PNG, JPEG, HEIC or HEIF file. Download cloud files first and check your free space. Try splitting very long images. Compatible 8-bit non-interlaced PNGs and upright JPEGs can be up to 250 megapixels, 16,384 pixels wide, 500,000 pixels tall and 512 MiB. Other images are limited to 36 megapixels, 30,000 pixels per side and 100 MiB. Each PDF can have up to 300 pages.</p></details>
+<details><summary>How do I restore Pro on a new iPhone?</summary><p>Pro is a one-time purchase. Use the Apple Account you used to buy it in the App Store. Connect to the internet and go to Settings → PageFit Pro → Restore purchases in PageFit. If the purchase is pending, wait for approval. Transfer saved PDFs separately before removing the app or changing devices.</p></details>
+<aside>
+<h2>Contact the developer</h2>
+<p>For help, include your device, iOS version and steps to reproduce the issue. Keep passwords, payment details and private screenshots out of your email.</p>
+<a class="email" href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a>
+</aside>
+<footer><span>© 2026 Zi Wu · PageFit 1.4</span></footer>
+</article></main></body>
+</html>

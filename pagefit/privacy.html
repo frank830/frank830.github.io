@@ -1,7 +1,80 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PageFit Privacy · 整页隐私说明</title><style>body{font:18px/1.7 system-ui,-apple-system,sans-serif;max-width:760px;margin:40px auto;padding:0 22px;color:#233f30;background:#f7f7f0}h1{font-size:2rem;line-height:1.2}h2{font-size:1.25rem;margin-top:2rem}a{color:#205b3a;text-underline-offset:3px}nav{display:flex;gap:16px;flex-wrap:wrap}section{margin:2.5rem 0}footer{font-size:.9rem;border-top:1px solid #becbb9;padding-top:1rem}a:focus-visible{outline:3px solid #315f45;outline-offset:4px}li{margin:.4rem 0}</style></head><body><header><h1>PageFit · Privacy policy</h1><nav aria-label="Page navigation"><a href="#chinese" lang="zh-Hans">中文</a><a href="support.html">Support</a></nav></header>
-<main><section aria-labelledby="local"><h2 id="local">Your images stay under your control</h2><p>PageFit processes the image you choose on your device and creates a PDF locally. The app has no account system, advertising SDK, analytics SDK or developer-operated server. It does not upload your images, PDFs or usage activity to the developer.</p><p>The system Photos and Files pickers let you choose the image to import. PageFit does not scan your whole photo library. A file stored with a cloud provider may be downloaded by that provider when you select it.</p></section>
-<section aria-labelledby="storage"><h2 id="storage">Local data and sharing</h2><p>Exported PDFs are stored in the app's local Documents/Exports folder and are visible through Files. Paper and language preferences are stored locally. The app does not use these preferences for tracking.</p><p>Files leave the app when you choose a share destination or save a copy elsewhere. Those destinations, including cloud drives and messaging apps, operate under their own privacy policies. Device backups are controlled by your system settings.</p><p>You can delete exported files in Files. Deleting the app removes its local app data, but not separately saved or shared copies, or copies retained in system backups.</p></section>
-<section aria-labelledby="support-contact"><h2 id="support-contact">If you contact support</h2><p>If you email <a href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a>, the developer receives the email address and any message or attachments you choose to send and uses them to respond to your request. Do not send private images or PDFs unless they are necessary, and remove sensitive details first.</p></section>
-<section aria-labelledby="site"><h2 id="site">This support website</h2><p>This page is hosted on GitHub Pages. GitHub may process request information such as your IP address and browser details to operate the site. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. These pages contain no added analytics or advertising scripts.</p></section>
-<section id="chinese" lang="zh-Hans" aria-labelledby="zh-privacy"><h1 id="zh-privacy">整页 · 隐私说明</h1><p>整页在设备上处理你选择的图片，并在本地生成 PDF。App 没有账号系统、广告 SDK、分析 SDK 或开发者运营的服务器，不会把图片、PDF 或使用活动上传给开发者。</p><h2>图片和文件</h2><p>你通过系统照片或文件选择器指定要导入的图片。整页不会扫描整个相册。如果选中的文件来自云盘，系统或相应服务商可能需要先下载该文件。</p><p>导出的 PDF 保存在应用的 Documents/Exports 文件夹，可从「文件」访问。纸张和语言偏好保存在本地，不用于跟踪。</p><p>只有在你选择分享对象或另存位置时，文件才会交给相应 App 或服务。云盘、通讯工具等接收方适用各自的隐私政策。设备备份由系统设置控制。</p><h2>删除数据</h2><p>可以在「文件」里删除导出的 PDF。删除 App 会移除设备上的应用本地数据，不会删除另存或分享出去的副本，系统备份中也可能保留数据。</p><h2>联系支持</h2><p>当你向 <a href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a> 发邮件时，开发者会收到你的邮箱地址，以及你主动发送的正文和附件，用于处理这次咨询。请勿发送不必要的私人图片或 PDF，发送前请移除敏感信息。</p><h2>这个网站</h2><p>本页面由 GitHub Pages 托管。GitHub 可能为运行网站处理 IP 地址、浏览器等请求信息，具体见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。本页面没有额外加入分析或广告脚本。</p></section></main><footer>© 2026 Zi Wu · Updated November 10, 2026</footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PageFit Privacy · 整页隐私政策</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f5fb;--card:#fff;--ink:#1d1c3d;--sub:#515268;--accent:#4139bd;--mark:#ffc281;--tint:#e8e7ff}
+@media(prefers-color-scheme:dark){:root{--paper:#141427;--card:#21213a;--ink:#fafaff;--sub:#c6c6df;--accent:#c0bdff;--tint:#302e54}}
+*{box-sizing:border-box}
+body{margin:0;overflow-wrap:anywhere;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,sans-serif}
+main{max-width:800px;padding:clamp(18px,5vw,45px);margin:auto}
+#chinese{display:none}#chinese:target{display:block}#chinese:target~#english{display:none}
+header,nav,.brand,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+.brand{font-weight:780;font-size:1.3rem}
+.brand i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--mark);color:#40220b;font:25px/1 system-ui}
+a{color:var(--accent);font-weight:650;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+nav a,.email{display:inline-block;background:var(--card);padding:10px 18px;border-radius:999px;text-decoration:none;text-align:center;min-height:44px}
+a:hover{text-decoration:underline}
+h1{font-size:clamp(2.25rem,7vw,3.8rem);line-height:1.1;letter-spacing:-.035em;font-weight:780;margin:52px 0 14px}
+p{margin:0;color:var(--sub);overflow-wrap:anywhere}
+.intro{font-size:1.13rem;line-height:1.5;max-width:580px;margin-bottom:34px}
+h2,summary{font-size:1.1rem;line-height:1.45;color:var(--ink);font-weight:710;margin:0}
+h2+p,details[open]>p{margin-top:10px}
+section,details,aside{margin:13px 0;padding:clamp(18px,4vw,28px);background:var(--card);border-radius:29px}
+details{padding-block:0}
+summary{cursor:pointer;list-style:none;position:relative;padding:19px 37px 19px 0;min-height:60px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);background:var(--tint);color:var(--accent);text-align:center;line-height:28px;font-weight:650;border-radius:50%;width:28px;height:28px}
+details[open] summary:after{content:"−"} details[open]>p{margin:0;padding-bottom:22px}
+aside{margin-top:26px;background:var(--tint)}aside a.email{background:var(--accent);color:var(--card);margin:16px 0 4px;overflow-wrap:anywhere;max-width:100%}
+footer{font-size:.9rem;padding:20px 0;color:var(--sub)}
+@media(max-width:480px){body{font-size:16px}nav{gap:6px}nav a{padding:10px 12px}h1{margin-top:35px}header{align-items:flex-start}}
+@media print{nav,summary:after{display:none}details:not([open])>p{display:block}}
+</style>
+</head>
+<body><main>
+<article lang="zh-Hans" id="chinese">
+<header><div class="brand"><i aria-hidden="true">✂︎</i>整页</div>
+<nav aria-label="页面导航"><a href="#english" lang="en">English</a><a href="support.html#chinese">帮助</a></nav></header>
+<h1>隐私政策</h1>
+<p class="intro">图片和 PDF 均在你的 iPhone 上处理。整页无需注册账号。</p>
+<section><h2>图片在本机处理</h2><p>整页只读取你通过「照片」「文件」或系统分享菜单选择的图片。分页分析和生成 PDF 都在 iPhone 上完成。整页不会把图片、PDF 或使用活动上传给开发者。应用没有账号系统、广告、追踪或分析服务。</p></section>
+<section><h2>本机文件与删除</h2><p>整页会在本机保存语言、纸张、触感反馈和分页提示偏好。编辑、预览和批量处理使用临时文件，这些文件会在不再使用时或下次启动时清理。保存或分享会把 PDF 写入「文件」中整页目录下的 Exports，你可以在那里删除。删除 App 会移除其本地数据。已经发送或另存到其他位置的副本可能仍然保留。</p></section>
+<section><h2>在「我的 PDF」里删除文件</h2><p>「我的 PDF」直接显示 Exports 中的文件。确认删除会删除该 PDF，原图和其他位置的副本不受影响。</p></section>
+<section><h2>从其他 App 分享到整页</h2><p>分享扩展会将所选图片的副本、可用的文件名、尺寸、文件大小和分享时间暂存在本机。该目录由扩展与整页共用，已排除在设备备份之外。成功导入或主动移除后，对应副本会移出收件列表。超过 24 小时的未导入副本会在下次检查时清理。原图不会被修改。</p></section>
+<section><h2>第三方服务与备份</h2><p>选取云端图片时，文件提供方可能需要下载图片。分享、打印或另存 PDF 会将其交给你选定的目标。文件提供方、接收方和设备备份按各自的设置与隐私做法处理数据。</p></section>
+<section><h2>购买与恢复</h2><p>付款、购买批准和恢复购买由 Apple 处理。整页在设备上通过 Apple 的 StoreKit 验证 Pro 是否有效。整页不会收到你的支付信息，也不会将交易发送到开发者服务器。</p></section>
+<section><h2>评分与评论</h2><p>为减少打扰，整页只在本机记录最近一次成功导出的日期和导出天数，最多计 3 天。向系统请求评分或主动打开 App Store 评分链接后，会清除这些记录，只保留一个不再邀请的标记。App Store 评分由 Apple 处理，整页无法获知你是否评分或给了几颗星。</p></section>
+<section><h2>支持与联系</h2><p>反馈页面只会将你填写的内容放入邮件草稿，不会自动附上图片、PDF 或日志。如果你主动发邮件求助，开发者会收到你的邮箱地址、正文及附件，用于回复咨询。相关邮件可能保留在支持邮箱，你可以通过下方地址请求删除。请在发送示例前移除个人信息。公开帮助和隐私网页由 GitHub Pages 托管，该服务可能处理 IP 地址等访问信息。页面未添加分析脚本。</p></section>
+<aside>
+<h2>联系开发者</h2>
+<p>需要帮助时，请说明设备型号、系统版本和复现步骤。不要发送密码、支付资料或未经脱敏的截图。</p>
+<a class="email" href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a>
+</aside>
+<footer><span>© 2026 Zi Wu · PageFit 1.4</span><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a></footer>
+</article>
+<article lang="en" id="english">
+<header><div class="brand"><i aria-hidden="true">✂︎</i>PageFit</div>
+<nav aria-label="Page navigation"><a href="#chinese" lang="zh-Hans">简体中文</a><a href="support.html">Support</a></nav></header>
+<h1>Privacy policy</h1>
+<p class="intro">PageFit processes your images and PDFs on your iPhone. No PageFit account is needed.</p>
+<section><h2>Your images stay on your device</h2><p>PageFit reads the images you choose in Photos, Files or the share sheet. It analyses page breaks and creates PDFs on your iPhone. PageFit does not upload your images, PDFs or activity to the developer. It has no app account, advertising, tracking or analytics service.</p></section>
+<section><h2>Local files and deletion</h2><p>PageFit stores your language, paper size, haptic feedback and page break tip preferences on this device. Editing, preview and batch files are temporary. PageFit cleans up its temporary files when they are released or on its next launch. Saving or sharing writes a PDF to the PageFit folder in Files, under Exports. You can delete saved files in Files. Deleting the app removes its local data. Copies you sent or saved elsewhere can remain.</p></section>
+<section><h2>Deleting a file in My PDFs</h2><p>My PDFs lists the files in Exports. Confirming Delete removes that PDF from the folder. Your original image and copies elsewhere are unaffected.</p></section>
+<section><h2>Sharing to PageFit</h2><p>The share extension stores a copy of each selected image, its name if provided, dimensions, file size and the time of the share in a local folder shared with PageFit. The folder is excluded from device backups. The app removes an inbox copy when you successfully import or remove it. It clears unclaimed copies older than 24 hours the next time it checks. Original files stay unchanged.</p></section>
+<section><h2>Other apps and backups</h2><p>Your file provider may download an image you select. Sharing, printing or copying a PDF sends it to the destination you choose. Your provider, the receiving app and any device backups operate under their own settings and privacy practices.</p></section>
+<section><h2>Purchases</h2><p>Apple handles payments, approvals and restores. PageFit uses Apple’s StoreKit on this device to verify whether Pro is active. PageFit does not receive your payment details or send purchases to a developer server.</p></section>
+<section><h2>Ratings and reviews</h2><p>To limit review requests, PageFit keeps the most recent successful export day and a count of up to three separate export days on this device. After requesting a review or opening the App Store review link, it replaces these with a flag to prevent further requests. Apple handles App Store ratings. PageFit cannot see whether you rated the app or how many stars you gave it.</p></section>
+<section><h2>Support and contact</h2><p>The feedback form opens an email draft with your text. It does not attach images, PDFs or logs. If you email support, the developer receives your address and anything you include to respond to your request. Messages may remain in the support mailbox. You may request deletion using the address below. Please remove personal information from examples. The public help and privacy pages are hosted by GitHub Pages, which may process web request data such as your IP address. No analytics scripts are added to these pages.</p></section>
+<aside>
+<h2>Contact the developer</h2>
+<p>For help, include your device, iOS version and steps to reproduce the issue. Keep passwords, payment details and private screenshots out of your email.</p>
+<a class="email" href="mailto:wuhoodev@gmail.com">wuhoodev@gmail.com</a>
+</aside>
+<footer><span>© 2026 Zi Wu · PageFit 1.4</span><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a></footer>
+</article></main></body>
+</html>
